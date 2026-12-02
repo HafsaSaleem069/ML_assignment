@@ -1,3 +1,4 @@
+# Streamlit Cloud app dependencies
 streamlit==1.64.0
 scikit-learn==1.7.2
 pandas==2.3.3
